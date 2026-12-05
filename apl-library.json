@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_ai_backend",
+  "package": "pydantic-ai-backend",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_ai_backend — مكتبة pydantic_ai_backends للغة APL للغة APL",
+  "description": "مكتبة pydantic_ai_backends للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_ai_backends.",
+  "entry": "pydantic_ai_backend_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-ai-backend"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_ai_backend"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_ai_backend"
+}
